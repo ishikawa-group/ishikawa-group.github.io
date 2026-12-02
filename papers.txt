@@ -1,5 +1,7 @@
 2026
 
+<u>Yang Long</u> & <u>Atsushi Ishikawa</u>, "Comparing Neural-Network Potential Workflows for Proton Diffusion in Y-Doped BaZrO3", ACS omega, accepted.
+
 <u>Maxim Shishkin</u> & <u>Atsushi Ishikawa</u>, "The role of Ni in stabilizing the BaZrO3 surfaces of Ni/BaZrO3 interfaces: Density Functional Theory analysis", Langmuir, 42, 20093 (2026) <a href="https://doi.org/10.1021/acs.langmuir.5c06802">10.1021/acs.langmuir.5c06802</a>
 
 <u>Yosuke Nakamura</u>, Shuntaro Watanabe, Hisashi Kozuka & <u>Atsushi Ishikawa</u>, "Low-Temperature Oxidative Coupling of Methane with,Proton-Conducting Ceramics: A Study on Acceptor-Doped BaZrO3", Journal of Catalysis, 459, 116876 (2026) <a href="https://doi.org/10.1016/j.jcat.2026.116876">10.1016/j.jcat.2026.116876</a>
@@ -14,146 +16,146 @@ Yusuke Majima, Yosuke Oyama, Eiji Ohta, <u>Long Yang</u>, <u>Atsushi Ishikawa</u
 
 2024
 
-Kaoru Hisama, <u>Atsushi Ishikawa</u>, Susan Menez Aspera, & Michihisa Koyama, "Theoretical Catalyst Screening of Multielement Alloy Catalysts for Ammonia Synthesis Using Machine Learning Potential and Generative Artificial Intelligence", Journal of Physical Chemistry C, 128, 44, 18750–18758 (2024)
+Kaoru Hisama, <u>Atsushi Ishikawa</u>, Susan Menez Aspera, & Michihisa Koyama, "Theoretical Catalyst Screening of Multielement Alloy Catalysts for Ammonia Synthesis Using Machine Learning Potential and Generative Artificial Intelligence", Journal of Physical Chemistry C, 128, 44, 18750–18758 (2024) <a href="https://doi.org/10.1021/acs.jpcc.4c04018">10.1021/acs.jpcc.4c04018</a>
 
-Yasufumi Sakai, Naoki Matsumura, Atsuki Inoue, Hiroshi Kawaguchi, Dang Thang, <u>Atsushi Ishikawa</u>, Árni Björn Höskuldsson & Egill Skúlason, "Active Learning for Graph Neural Networks Training in Catalyst Energy Prediction", IJCNN 2024
+Yasufumi Sakai, Naoki Matsumura, Atsuki Inoue, Hiroshi Kawaguchi, Dang Thang, <u>Atsushi Ishikawa</u>, Árni Björn Höskuldsson & Egill Skúlason, "Active Learning for Graph Neural Networks Training in Catalyst Energy Prediction", IJCNN 2024 <a href="https://doi.org/10.1109/ijcnn60899.2024.10650978">10.1109/ijcnn60899.2024.10650978</a>
 
-Tetsuro Morooka, Tamao Shishido, Ruttala Devivaraprasad, Ganesan Elumalai, Makoto Aoki, Tetsuroh Shirasawa, Takuya Nakanishi, <u>Atsushi Ishikawa</u>, Toshihiro Kondo & Takuya Masuda, "Potential-Dependent and Face Orientation-Dependent Electrochemical Oxidative Desorption Behavior of Sulfur Species Adsorbed on Platinum Single Crystal Surfaces", Journal of Physical Chemistry C, 128, 39, 16426–16436 (2024)
+Tetsuro Morooka, Tamao Shishido, Ruttala Devivaraprasad, Ganesan Elumalai, Makoto Aoki, Tetsuroh Shirasawa, Takuya Nakanishi, <u>Atsushi Ishikawa</u>, Toshihiro Kondo & Takuya Masuda, "Potential-Dependent and Face Orientation-Dependent Electrochemical Oxidative Desorption Behavior of Sulfur Species Adsorbed on Platinum Single Crystal Surfaces", Journal of Physical Chemistry C, 128, 39, 16426–16436 (2024) <a href="https://doi.org/10.1021/acs.jpcc.4c03227">10.1021/acs.jpcc.4c03227</a>
 
-Donglin Li, Sota Seki, <u>Atsushi Ishikawa</u>, Kenichiro Omoto, Kazuma Yasuhara, Gwénaël Rapenne & Shigeki Kawai, "Procrystalline Self-Assembly of Desymmetrized Pentaphenylcyclopentadiene", Journal of Physical Chemistry Letters, 15, 30, 7628–7634 (2024)
+Donglin Li, Sota Seki, <u>Atsushi Ishikawa</u>, Kenichiro Omoto, Kazuma Yasuhara, Gwénaël Rapenne & Shigeki Kawai, "Procrystalline Self-Assembly of Desymmetrized Pentaphenylcyclopentadiene", Journal of Physical Chemistry Letters, 15, 30, 7628–7634 (2024) <a href="https://doi.org/10.1021/acs.jpclett.4c01364">10.1021/acs.jpclett.4c01364</a>
 
-Kewei Sun, <u>Atsushi Ishikawa</u>, Ryota Itaya, Yuichiro Toichi, Takuya Yamakado, Atsuhiro Osuka, Takayuki Tanaka, Kazuyuki Sakamoto & Shigeki Kawai, "On-Surface Synthesis of Polyene Linked Porphyrin Cooligomer", ACS Nano, 18, 21, 13551–13559 (2024)
+Kewei Sun, <u>Atsushi Ishikawa</u>, Ryota Itaya, Yuichiro Toichi, Takuya Yamakado, Atsuhiro Osuka, Takayuki Tanaka, Kazuyuki Sakamoto & Shigeki Kawai, "On-Surface Synthesis of Polyene Linked Porphyrin Cooligomer", ACS Nano, 18, 21, 13551–13559 (2024) <a href="https://doi.org/10.1021/acsnano.3c12849">10.1021/acsnano.3c12849</a>
 
-<u>Atsushi Ishikawa</u>, "Machine-Learning Descriptor Search on the Density of States Profile of Bimetallic Alloy Systems and Comparison with the d-Band Center Theory", Journal of Computational Chemistry, 45, 19, 1682-1689 (2024)
+<u>Atsushi Ishikawa</u>, "Machine-Learning Descriptor Search on the Density of States Profile of Bimetallic Alloy Systems and Comparison with the d-Band Center Theory", Journal of Computational Chemistry, 45, 19, 1682-1689 (2024) <a href="https://doi.org/10.1002/jcc.27360">10.1002/jcc.27360</a>
 
-Fumiaki Amano, <u>Atsushi Ishikawa</u>, Hiromasa Sato, Chiho Akamoto, Surya Pratap Singh, Seiji Yamazoe & Toshiki Sugimoto, "Facilitating Methane Conversion and Hydrogen Evolution on Platinized Gallium Oxide Photocatalyst through Liquid-like Water Nanofilm Formation", Catalysis Today, 426, 15, 114375 (2024)
+Fumiaki Amano, <u>Atsushi Ishikawa</u>, Hiromasa Sato, Chiho Akamoto, Surya Pratap Singh, Seiji Yamazoe & Toshiki Sugimoto, "Facilitating Methane Conversion and Hydrogen Evolution on Platinized Gallium Oxide Photocatalyst through Liquid-like Water Nanofilm Formation", Catalysis Today, 426, 15, 114375 (2024) <a href="https://doi.org/10.1016/j.cattod.2023.114375">10.1016/j.cattod.2023.114375</a>
 
 2023
 
-Yasufumi Sakai, Thang Dang, Shigeki Fukuta, Koichi Shirahata, Atsushi Ishikawa, Atsuki Inoue, Hiroshi Kawaguchi, Árni Björn Höskuldsson & Egill Skúlason, "Self-Supervised Learning with Atom Replacement for Catalyst Energy Prediction by Graph Neural Networks", Procedia Computer Science, 222, 458-467 (2023)
+Yasufumi Sakai, Thang Dang, Shigeki Fukuta, Koichi Shirahata, Atsushi Ishikawa, Atsuki Inoue, Hiroshi Kawaguchi, Árni Björn Höskuldsson & Egill Skúlason, "Self-Supervised Learning with Atom Replacement for Catalyst Energy Prediction by Graph Neural Networks", Procedia Computer Science, 222, 458-467 (2023) <a href="https://doi.org/10.1016/j.procs.2023.08.184">10.1016/j.procs.2023.08.184</a>
 
-Yosuke Oyama, Takumi Honda, <u>Atsushi Ishikawa</u> & Koichi Shirahata, "Accelerating Hybrid DFT Simulations Using Performance Modeling on Supercomputers", CCGRID 2023 (2023)
+Yosuke Oyama, Takumi Honda, <u>Atsushi Ishikawa</u> & Koichi Shirahata, "Accelerating Hybrid DFT Simulations Using Performance Modeling on Supercomputers", CCGRID 2023 (2023) <a href="https://doi.org/10.1109/ccgrid57682.2023.00055">10.1109/ccgrid57682.2023.00055</a>
 
-Árni Björn Höskuldsson, Thang Dang, Yasufumi Sakai, <u>Atsushi Ishikawa</u> & Egill Skúlason, "High-Throughput Computational Screening of Doped Transition Metal Oxides as Catalysts for Nitrogen Reduction", Cell Reports Physical Science, 4, 101595 (2023)
+Árni Björn Höskuldsson, Thang Dang, Yasufumi Sakai, <u>Atsushi Ishikawa</u> & Egill Skúlason, "High-Throughput Computational Screening of Doped Transition Metal Oxides as Catalysts for Nitrogen Reduction", Cell Reports Physical Science, 4, 101595 (2023) <a href="https://doi.org/10.1016/j.xcrp.2023.101595">10.1016/j.xcrp.2023.101595</a>
 
-Aoi Matsuda, Kazuhiko Obara, <u>Atsushi Ishikawa</u>, Meng-Hsuan Tsai, Chia-Hsin Wang, Yu-Chuan Lin, Michikazu Hara & Keigo Kamata, "Bismuth Phosphate Nanoparticle Catalyst for Direct Oxidation of Methane into Formaldehyde", Catalysis Science & Technology, 13, 5180-5189 (2023)
+Aoi Matsuda, Kazuhiko Obara, <u>Atsushi Ishikawa</u>, Meng-Hsuan Tsai, Chia-Hsin Wang, Yu-Chuan Lin, Michikazu Hara & Keigo Kamata, "Bismuth Phosphate Nanoparticle Catalyst for Direct Oxidation of Methane into Formaldehyde", Catalysis Science & Technology, 13, 5180-5189 (2023) <a href="https://doi.org/10.1039/d3cy00590a">10.1039/d3cy00590a</a>
 
-Xiushang Xu, Kewei Sun, <u>Atsushi Ishikawa</u>, Akimitsu Narita & Shigeki Kawai, "Magnetism in Nonplanar Zigzag Edge Termini of Graphene Nanoribbons", Angewandte Chemie International Edition, e202302534 (2023)
+Xiushang Xu, Kewei Sun, <u>Atsushi Ishikawa</u>, Akimitsu Narita & Shigeki Kawai, "Magnetism in Nonplanar Zigzag Edge Termini of Graphene Nanoribbons", Angewandte Chemie International Edition, e202302534 (2023) <a href="https://doi.org/10.1002/anie.202302534">10.1002/anie.202302534</a>
 
-Hiromasa Sato, <u>Atsushi Ishikawa</u>, Hikaru Saito, Taisuke Higashi, Kotaro Takeyasu & Toshiki Sugimoto, "Critical Impacts of Interfacial Water on C–H Activation in Photocatalytic Methane Conversion", Communications Chemistry, 6(1) (2023)
+Hiromasa Sato, <u>Atsushi Ishikawa</u>, Hikaru Saito, Taisuke Higashi, Kotaro Takeyasu & Toshiki Sugimoto, "Critical Impacts of Interfacial Water on C–H Activation in Photocatalytic Methane Conversion", Communications Chemistry, 6(1) (2023) <a href="https://doi.org/10.1038/s42004-022-00803-3">10.1038/s42004-022-00803-3</a>
 
 2022
 
-Koki Obinata, Tomofumi Nakayama, <u>Atsushi Ishikawa</u>, Keitaro Sodeyama, Kenji Nagata, Yasuhiko Igarashi & Masato Okada, "Data Integration for Multiple Alkali Metals in Predicting Coordination Energies Based on Bayesian Inference", Science and Technology of Advanced Materials: Methods, 2(1), 355–364 (2022)
+Koki Obinata, Tomofumi Nakayama, <u>Atsushi Ishikawa</u>, Keitaro Sodeyama, Kenji Nagata, Yasuhiko Igarashi & Masato Okada, "Data Integration for Multiple Alkali Metals in Predicting Coordination Energies Based on Bayesian Inference", Science and Technology of Advanced Materials: Methods, 2(1), 355–364 (2022) <a href="https://doi.org/10.1080/27660400.2022.2108353">10.1080/27660400.2022.2108353</a>
 
-<u>Atsushi Ishikawa</u>, Fumiya Murase, Yoshitaka Tateyama & Junichiro Otomo, "Favorable Role of the Metal-Support Perimeter Region in Electrochemical NH<sub>3</sub> Synthesis: A Density Functional Theory Study on Ru/BaCeO3", ACS Omega, 7(30), 26107–26115 (2022)
+<u>Atsushi Ishikawa</u>, Fumiya Murase, Yoshitaka Tateyama & Junichiro Otomo, "Favorable Role of the Metal-Support Perimeter Region in Electrochemical NH<sub>3</sub> Synthesis: A Density Functional Theory Study on Ru/BaCeO3", ACS Omega, 7(30), 26107–26115 (2022) <a href="https://doi.org/10.1021/acsomega.2c01222">10.1021/acsomega.2c01222</a>
 
-<u>Atsushi Ishikawa</u>, "Heterogeneous Catalyst Design by Generative Adversarial Network and First-principles Based Microkinetics", Scientific Reports, 12(1) (2022)
+<u>Atsushi Ishikawa</u>, "Heterogeneous Catalyst Design by Generative Adversarial Network and First-principles Based Microkinetics", Scientific Reports, 12(1) (2022) <a href="https://doi.org/10.1038/s41598-022-15586-9">10.1038/s41598-022-15586-9</a>
 
-Shigeki Kawai, <u>Atsushi Ishikawa</u>, Shin-ichiro Ishida, Takuya Yamakado, Yujing Ma, Kewei Sun, Yoshitaka Tateyama, Rémy Pawlak, Ernst Meyer, Shohei Saito & Atsuhiro Osuka. "On-Surface Synthesis of Porphyrin-Complex Multi-Block Co-Oligomers by Defluorinative Coupling", Angewandte Chemie International Edition, 61, e202114697 (2022)
+Shigeki Kawai, <u>Atsushi Ishikawa</u>, Shin-ichiro Ishida, Takuya Yamakado, Yujing Ma, Kewei Sun, Yoshitaka Tateyama, Rémy Pawlak, Ernst Meyer, Shohei Saito & Atsuhiro Osuka. "On-Surface Synthesis of Porphyrin-Complex Multi-Block Co-Oligomers by Defluorinative Coupling", Angewandte Chemie International Edition, 61, e202114697 (2022) <a href="https://doi.org/10.1002/anie.202114697">10.1002/anie.202114697</a>
 
 2021
 
-Yuuki Sugawara, Keigo Kamata, <u>Atsushi Ishikawa</u>, Yoshitaka Tateyama & Takeo Yamaguchi, "Efficient Oxygen Evolution Electrocatalysis on CaFe2O4 and Its Reaction Mechanism", ACS Applied Energy Materials, 4(4), 3057–3066 (2021)
+Yuuki Sugawara, Keigo Kamata, <u>Atsushi Ishikawa</u>, Yoshitaka Tateyama & Takeo Yamaguchi, "Efficient Oxygen Evolution Electrocatalysis on CaFe2O4 and Its Reaction Mechanism", ACS Applied Energy Materials, 4(4), 3057–3066 (2021) <a href="https://doi.org/10.1021/acsaem.0c02710">10.1021/acsaem.0c02710</a>
 
-<u>Atsushi Ishikawa</u> & Yoshitaka Tateyama, "Hybrid Functional Study of H-Abstraction from Methane by Li-Doped, Pristine and Stepped MgO(100) and MgO(110) Surfaces", Catalysis Letters, 151(3), 627–633 (2021)
+<u>Atsushi Ishikawa</u> & Yoshitaka Tateyama, "Hybrid Functional Study of H-Abstraction from Methane by Li-Doped, Pristine and Stepped MgO(100) and MgO(110) Surfaces", Catalysis Letters, 151(3), 627–633 (2021) <a href="https://doi.org/10.1007/s10562-020-03358-x">10.1007/s10562-020-03358-x</a>
 
-<u>Atsushi Ishikawa</u> & Yoshitaka Tateyama, "A First-Principles Microkinetics for Homogeneous-Heterogeneous Reactions: Application to Oxidative Coupling of Methane Catalyzed by Magnesium Oxide", ACS Catalysis, 11(5), 2691–2700 (2021)
+<u>Atsushi Ishikawa</u> & Yoshitaka Tateyama, "A First-Principles Microkinetics for Homogeneous-Heterogeneous Reactions: Application to Oxidative Coupling of Methane Catalyzed by Magnesium Oxide", ACS Catalysis, 11(5), 2691–2700 (2021) <a href="https://doi.org/10.1021/acscatal.0c04104">10.1021/acscatal.0c04104</a>
 
-Takanori Koitaya, <u>Atsushi Ishikawa</u>, Shinya Yoshimoto & Jun Yoshinobu, "C-H Bond Activation of Methane through Electronic Interaction with Pd(110)", The Journal of Physical Chemistry C, 125(2), 1368–1377 (2021)
+Takanori Koitaya, <u>Atsushi Ishikawa</u>, Shinya Yoshimoto & Jun Yoshinobu, "C-H Bond Activation of Methane through Electronic Interaction with Pd(110)", The Journal of Physical Chemistry C, 125(2), 1368–1377 (2021) <a href="https://doi.org/10.1021/acs.jpcc.0c09537">10.1021/acs.jpcc.0c09537</a>
 
-Kota Murakami, Yuta Mizutani, Hiroshi Sampei, <u>Atsushi Ishikawa</u>, Yuta Tanaka, Sasuga Hayashi, Sae Doi, Takuma Higo, Hideaki Tsuneki, Hiromi Nakai & Yasushi Sekine, "Theoretical Prediction by DFT and Experimental Observation of Heterocation-doping Effects on Hydrogen Adsorption and Migration over the CeO2(111) Surface", Physical Chemistry Chemical Physics 23, 4509-4516 (2021)
+Kota Murakami, Yuta Mizutani, Hiroshi Sampei, <u>Atsushi Ishikawa</u>, Yuta Tanaka, Sasuga Hayashi, Sae Doi, Takuma Higo, Hideaki Tsuneki, Hiromi Nakai & Yasushi Sekine, "Theoretical Prediction by DFT and Experimental Observation of Heterocation-doping Effects on Hydrogen Adsorption and Migration over the CeO2(111) Surface", Physical Chemistry Chemical Physics 23, 4509-4516 (2021) <a href="https://doi.org/10.1039/d0cp05752e">10.1039/d0cp05752e</a>
 
 2020
 
-Satoshi Haku, <u>Atsushi Ishikawa</u>, Akira Musha, Hiroyasu Nakayama, Takashi Yamamoto & Kazuya Ando, "Surface Rashba-Edelstein Spin-Orbit Torque Revealed by Molecular Self-Assembly", Physical Review Applied, 13(4) (2020)
+Satoshi Haku, <u>Atsushi Ishikawa</u>, Akira Musha, Hiroyasu Nakayama, Takashi Yamamoto & Kazuya Ando, "Surface Rashba-Edelstein Spin-Orbit Torque Revealed by Molecular Self-Assembly", Physical Review Applied, 13(4) (2020) <a href="https://doi.org/10.1103/physrevapplied.13.044069">10.1103/physrevapplied.13.044069</a>
 
-Ryuya Sakai, Kota Murakami, Yuta Mizutani, Yuta Tanaka, Sasuga Hayashi, <u>Atsushi Ishikawa</u>, Takuma Higo, Shuhei Ogo, Hideaki Tsuneki, Hiromi Nakai & Yasushi Sekine, "Agglomeration Suppression of a Fe-Supported Catalyst and its Utilization for Low-Temperature Ammonia Synthesis in an Electric Field", ACS Omega, 5(12), 6846–6851 (2020)
+Ryuya Sakai, Kota Murakami, Yuta Mizutani, Yuta Tanaka, Sasuga Hayashi, <u>Atsushi Ishikawa</u>, Takuma Higo, Shuhei Ogo, Hideaki Tsuneki, Hiromi Nakai & Yasushi Sekine, "Agglomeration Suppression of a Fe-Supported Catalyst and its Utilization for Low-Temperature Ammonia Synthesis in an Electric Field", ACS Omega, 5(12), 6846–6851 (2020) <a href="https://doi.org/10.1021/acsomega.0c00170">10.1021/acsomega.0c00170</a>
 
-<u>Atsushi Ishikawa</u> & Yoshitaka Tateyama, "What Is the Active Site for the Oxidative Coupling of Methane Catalyzed by MgO? A Metadynamics-Biased Ab Initio Molecular Dynamics Study", The Journal of Physical Chemistry C, 124(11), 6054–6062 (2020)
+<u>Atsushi Ishikawa</u> & Yoshitaka Tateyama, "What Is the Active Site for the Oxidative Coupling of Methane Catalyzed by MgO? A Metadynamics-Biased Ab Initio Molecular Dynamics Study", The Journal of Physical Chemistry C, 124(11), 6054–6062 (2020) <a href="https://doi.org/10.1021/acs.jpcc.9b09959">10.1021/acs.jpcc.9b09959</a>
 
-Kota Murakami, Shuhei Ogo, <u>Atsushi Ishikawa</u>, Yuna Takeno, Takuma Higo, Hideaki Tsuneki, Hiromi Nakai & Yasushi Sekine, Heteroatom Doping Effects on Interaction of H2O and CeO2 (111) Surfaces Studied using Density Functional Theory: Key Roles of Ionic Radius and Dispersion", The Journal of Chemical Physics, 152(1), 014707 (2020)
+Kota Murakami, Shuhei Ogo, <u>Atsushi Ishikawa</u>, Yuna Takeno, Takuma Higo, Hideaki Tsuneki, Hiromi Nakai & Yasushi Sekine, Heteroatom Doping Effects on Interaction of H2O and CeO2 (111) Surfaces Studied using Density Functional Theory: Key Roles of Ionic Radius and Dispersion", The Journal of Chemical Physics, 152(1), 014707 (2020) <a href="https://doi.org/10.1063/1.5138670">10.1063/1.5138670</a>
 
 2019
 
-Kota Murakami, Yuta Tanaka, Sasuga Hayashi, Ryuya Sakai, Yudai Hisai, Yuta Mizutani, <u>Atsushi Ishikawa</u>, Takuma Higo, Shuhei Ogo, Jeong Gil Seo, Hideaki Tsuneki, Hiromi Nakai & Yasushi Sekine, "Governing Factors of Supports of Ammonia Synthesis in an Electric Field Found using Density Functional Theory", The Journal of Chemical Physics, 151(6), 064708 (2019)
+Kota Murakami, Yuta Tanaka, Sasuga Hayashi, Ryuya Sakai, Yudai Hisai, Yuta Mizutani, <u>Atsushi Ishikawa</u>, Takuma Higo, Shuhei Ogo, Jeong Gil Seo, Hideaki Tsuneki, Hiromi Nakai & Yasushi Sekine, "Governing Factors of Supports of Ammonia Synthesis in an Electric Field Found using Density Functional Theory", The Journal of Chemical Physics, 151(6), 064708 (2019) <a href="https://doi.org/10.1063/1.5111920">10.1063/1.5111920</a>
 
-Takahiro Hirai, Masaki Okoshi, <u>Atsushi Ishikawa</u> & Hiromi Nakai, "Temperature- and pressure-dependent Adsorption Configuration of NO Molecules on Rh(111) Surface: A Theoretical Study. Surface Science", 686, 58–62 (2019)
+Takahiro Hirai, Masaki Okoshi, <u>Atsushi Ishikawa</u> & Hiromi Nakai, "Temperature- and pressure-dependent Adsorption Configuration of NO Molecules on Rh(111) Surface: A Theoretical Study. Surface Science", 686, 58–62 (2019) <a href="https://doi.org/10.1016/j.susc.2019.04.004">10.1016/j.susc.2019.04.004</a>
 
-<u>Atsushi Ishikawa</u> & Yoshitaka Tateyama, "Reaction energy Benchmarks of Hydrocarbon Combustion by Gaussian Basis and Plane Wave Basis Approaches", Journal of Computational Chemistry, 40(20), 1866–1873 (2019)
+<u>Atsushi Ishikawa</u> & Yoshitaka Tateyama, "Reaction energy Benchmarks of Hydrocarbon Combustion by Gaussian Basis and Plane Wave Basis Approaches", Journal of Computational Chemistry, 40(20), 1866–1873 (2019) <a href="https://doi.org/10.1002/jcc.25838">10.1002/jcc.25838</a>
 
-<u>Atsushi Ishikawa</u>, Keitaro Sodeyama, Yasuhiko Igarashi, Tomofumi Nakayama, Yoshitaka Tateyama & Masato Okada, "Machine Learning Prediction of Coordination Energies for Alkali Group Elements in Battery Electrolyte Solvents", Physical Chemistry Chemical Physics, 21(48), 26399–26405 (2019)
+<u>Atsushi Ishikawa</u>, Keitaro Sodeyama, Yasuhiko Igarashi, Tomofumi Nakayama, Yoshitaka Tateyama & Masato Okada, "Machine Learning Prediction of Coordination Energies for Alkali Group Elements in Battery Electrolyte Solvents", Physical Chemistry Chemical Physics, 21(48), 26399–26405 (2019) <a href="https://doi.org/10.1039/c9cp03679b">10.1039/c9cp03679b</a>
 
-Takahiro Hirai & <u>Atsushi Ishikawa</u>, "Theoretical Analysis on Temperature- and Pressure-Dependences of NO-CO-O2 Reaction on Rh(111) Surface", Journal of Computer Chemistry, Japan, 18(1), 70–77 (2019)
+Takahiro Hirai & <u>Atsushi Ishikawa</u>, "Theoretical Analysis on Temperature- and Pressure-Dependences of NO-CO-O2 Reaction on Rh(111) Surface", Journal of Computer Chemistry, Japan, 18(1), 70–77 (2019) <a href="https://doi.org/10.2477/jccj.2018-0035">10.2477/jccj.2018-0035</a>
 
 2018
 
-Kota Murakami, Yuta Tanaka, Ryuya Sakai, Kenta Toko, Kazuharu Ito, <u>Atsushi Ishikawa</u>, Takuma Higo, Tomohiro Yabe, Shuhei Ogo, Masatoshi Ikeda, Hideaki Tsuneki, Hiromi Nakai & Yasushi Sekine, "The Important Role of N2H Formation Energy for Low-temperature Ammonia Synthesis in an Electric Field", Catalysis Today (2018)
+Kota Murakami, Yuta Tanaka, Ryuya Sakai, Kenta Toko, Kazuharu Ito, <u>Atsushi Ishikawa</u>, Takuma Higo, Tomohiro Yabe, Shuhei Ogo, Masatoshi Ikeda, Hideaki Tsuneki, Hiromi Nakai & Yasushi Sekine, "The Important Role of N2H Formation Energy for Low-temperature Ammonia Synthesis in an Electric Field", Catalysis Today (2018) <a href="https://doi.org/10.1016/j.cattod.2018.10.055">10.1016/j.cattod.2018.10.055</a>
 
-<u>Atsushi Ishikawa</u> & Yoshitaka Tateyama, "First-Principles Microkinetic Analysis of NO + CO Reactions on Rh(111) Surface toward Understanding NOx Reduction Pathways", The Journal of Physical Chemistry C, 122(30), 17378–17388 (2018)
+<u>Atsushi Ishikawa</u> & Yoshitaka Tateyama, "First-Principles Microkinetic Analysis of NO + CO Reactions on Rh(111) Surface toward Understanding NOx Reduction Pathways", The Journal of Physical Chemistry C, 122(30), 17378–17388 (2018) <a href="https://doi.org/10.1021/acs.jpcc.8b05906">10.1021/acs.jpcc.8b05906</a>
 
-<u>Atsushi Ishikawa</u>, Toshiki Doi & Hiromi Nakai, "Catalytic Performance of Ru, Os, and Rh Nanoparticles for Ammonia Synthesis: A Density Functional Theory Analysis", Journal of Catalysis, 357, 213–222 (2018)
+<u>Atsushi Ishikawa</u>, Toshiki Doi & Hiromi Nakai, "Catalytic Performance of Ru, Os, and Rh Nanoparticles for Ammonia Synthesis: A Density Functional Theory Analysis", Journal of Catalysis, 357, 213–222 (2018) <a href="https://doi.org/10.1016/j.jcat.2017.11.018">10.1016/j.jcat.2017.11.018</a>
 
-Shuhei Ogo, Hideaki Nakatsubo, Kousei Iwasaki, Ayaka Sato, Kota Murakami, Tomohiro Yabe, <u>Atsushi Ishikawa</u>, Hiromi Nakai & Yasushi Sekine, "Electron-Hopping Brings Lattice Strain and High Catalytic Activity in the Low-Temperature Oxidative Coupling of Methane in an Electric Field", The Journal of Physical Chemistry C, 122(4), 2089–2096 (2018)
+Shuhei Ogo, Hideaki Nakatsubo, Kousei Iwasaki, Ayaka Sato, Kota Murakami, Tomohiro Yabe, <u>Atsushi Ishikawa</u>, Hiromi Nakai & Yasushi Sekine, "Electron-Hopping Brings Lattice Strain and High Catalytic Activity in the Low-Temperature Oxidative Coupling of Methane in an Electric Field", The Journal of Physical Chemistry C, 122(4), 2089–2096 (2018) <a href="https://doi.org/10.1021/acs.jpcc.7b08994">10.1021/acs.jpcc.7b08994</a>
 
 2017
 
-Fumiko Deushi, <u>Atsushi Ishikawa</u> & Hiromi Nakai, "Density Functional Theory Analysis of Elementary Reactions in NOx Reduction on Rh Surfaces and Rh Clusters", The Journal of Physical Chemistry C, 121(28), 15272–15281 (2017)
+Fumiko Deushi, <u>Atsushi Ishikawa</u> & Hiromi Nakai, "Density Functional Theory Analysis of Elementary Reactions in NOx Reduction on Rh Surfaces and Rh Clusters", The Journal of Physical Chemistry C, 121(28), 15272–15281 (2017) <a href="https://doi.org/10.1021/acs.jpcc.7b04526">10.1021/acs.jpcc.7b04526</a>
 
-Kei Teranishi, <u>Atsushi Ishikawa</u>, Hiroshi Sato & Hiromi Nakai, "Systematic Investigation of the Thermodynamic Properties of Amine Solvents for CO2 Chemical Absorption Using the Cluster-Continuum Model", Bulletin of the Chemical Society of Japan, 90(4), 451–460 (2017)
+Kei Teranishi, <u>Atsushi Ishikawa</u>, Hiroshi Sato & Hiromi Nakai, "Systematic Investigation of the Thermodynamic Properties of Amine Solvents for CO2 Chemical Absorption Using the Cluster-Continuum Model", Bulletin of the Chemical Society of Japan, 90(4), 451–460 (2017) <a href="https://doi.org/10.1246/bcsj.20160375">10.1246/bcsj.20160375</a>
 
-Ryo Manabe, Hideaki Nakatsubo, Ami Gondo, Kota Murakami, Shuhei Ogo, Hideaki Tsuneki, Masatoshi Ikeda, <u>Atsushi Ishikawa</u>, Hiromi Nakai & Yasushi Sekine, "Electrocatalytic Synthesis of Ammonia by Surface Proton Hopping", Chemical Science, 8(8), 5434–5439 (2017)
+Ryo Manabe, Hideaki Nakatsubo, Ami Gondo, Kota Murakami, Shuhei Ogo, Hideaki Tsuneki, Masatoshi Ikeda, <u>Atsushi Ishikawa</u>, Hiromi Nakai & Yasushi Sekine, "Electrocatalytic Synthesis of Ammonia by Surface Proton Hopping", Chemical Science, 8(8), 5434–5439 (2017) <a href="https://doi.org/10.1039/c7sc00840f">10.1039/c7sc00840f</a>
 
 2016
 
-<u>Atsushi Ishikawa</u>, Masahiro Kamata & Hiromi Nakai, "Quantum Chemical Approach for Condensed-phase Thermochemistry (IV): Solubility of Gaseous Molecules", Chemical Physics Letters, 655-656, 103–109 (2016)
+<u>Atsushi Ishikawa</u>, Masahiro Kamata & Hiromi Nakai, "Quantum Chemical Approach for Condensed-phase Thermochemistry (IV): Solubility of Gaseous Molecules", Chemical Physics Letters, 655-656, 103–109 (2016) <a href="https://doi.org/10.1016/j.cplett.2016.05.041">10.1016/j.cplett.2016.05.041</a>
 
-<u>Atsushi Ishikawa</u> & Hiromi Nakai, "Quantum Chemical Approach for Condensed-phase Thermochemistry (III): Accurate Evaluation of Proton Hydration Energy and Standard Hydrogen Electrode Potential", Chemical Physics Letters, 650, 159–164 (2016)
+<u>Atsushi Ishikawa</u> & Hiromi Nakai, "Quantum Chemical Approach for Condensed-phase Thermochemistry (III): Accurate Evaluation of Proton Hydration Energy and Standard Hydrogen Electrode Potential", Chemical Physics Letters, 650, 159–164 (2016) <a href="https://doi.org/10.1016/j.cplett.2016.03.004">10.1016/j.cplett.2016.03.004</a>
 
-Kei Teranishi, <u>Atsushi Ishikawa</u> & Hiromi Nakai, "Computational Chemistry Studies on CO2 Chemical Absorption Technique: Challenge on Energy and Environmental Issue", Journal of Computer Chemistry, Japan, 15(2), A15–A29 (2016)
+Kei Teranishi, <u>Atsushi Ishikawa</u> & Hiromi Nakai, "Computational Chemistry Studies on CO2 Chemical Absorption Technique: Challenge on Energy and Environmental Issue", Journal of Computer Chemistry, Japan, 15(2), A15–A29 (2016) <a href="https://doi.org/10.2477/jccj.2016-0010">10.2477/jccj.2016-0010</a>
 
 2015
 
-Masaki Okoshi, <u>Atsushi Ishikawa</u>, Yoshiumi Kawamura & Hiromi Nakai, "Theoretical Analysis of the Oxidation Potentials of Organic Electrolyte Solvents", ECS Electrochemistry Letters, 4(9), A103–A105 (2015)
+Masaki Okoshi, <u>Atsushi Ishikawa</u>, Yoshiumi Kawamura & Hiromi Nakai, "Theoretical Analysis of the Oxidation Potentials of Organic Electrolyte Solvents", ECS Electrochemistry Letters, 4(9), A103–A105 (2015) <a href="https://doi.org/10.1149/2.0051509eel">10.1149/2.0051509eel</a>
 
-<u>Atsushi Ishikawa</u> & Hiromi Nakai, "Quantum Chemical Approach for Condensed-phase Thermochemistry (II): Applications to Formation and Combustion Reactions of Liquid Organic Molecules", Chemical Physics Letters, 624, 6–11 (2015)
+<u>Atsushi Ishikawa</u> & Hiromi Nakai, "Quantum Chemical Approach for Condensed-phase Thermochemistry (II): Applications to Formation and Combustion Reactions of Liquid Organic Molecules", Chemical Physics Letters, 624, 6–11 (2015) <a href="https://doi.org/10.1016/j.cplett.2015.01.054">10.1016/j.cplett.2015.01.054</a>
 
 2014
 
-Hiromi Nakai & <u>Atsushi Ishikawa</u>, "Quantum Chemical Approach for Condensed-phase Thermochemistry: Proposal of a Harmonic Solvation Model", The Journal of Chemical Physics, 141(17), 174106 (2014)
+Hiromi Nakai & <u>Atsushi Ishikawa</u>, "Quantum Chemical Approach for Condensed-phase Thermochemistry: Proposal of a Harmonic Solvation Model", The Journal of Chemical Physics, 141(17), 174106 (2014) <a href="https://doi.org/10.1063/1.4900629">10.1063/1.4900629</a>
 
-Yuta Takada, Masaki Okoshi, Minoru Hoshino, <u>Atsushi Ishikawa</u>, Makoto Ishikawa</u> & Hiromi Nakai, "Theoretical Study on Excess-Electron Transfer in DNA Based on the Marcus Theory", Journal of Computer Chemistry, Japan, 13(4), 242–249 (2014)
+Yuta Takada, Masaki Okoshi, Minoru Hoshino, <u>Atsushi Ishikawa</u>, Makoto Ishikawa</u> & Hiromi Nakai, "Theoretical Study on Excess-Electron Transfer in DNA Based on the Marcus Theory", Journal of Computer Chemistry, Japan, 13(4), 242–249 (2014) <a href="https://doi.org/10.2477/jccj.2014-0011">10.2477/jccj.2014-0011</a>
 
 2013
 
-<u>Atsushi Ishikawa</u> & Hiroshi Nakatsuji, "XPS of Oxygen Atoms on Ag(111) and Ag(110) Surfaces: Accurate Study with SAC/SAC-CI Combined with Dipped Adcluster Model", Journal of Computational Chemistry, 34(21), 1828–1834 (2013)
+<u>Atsushi Ishikawa</u> & Hiroshi Nakatsuji, "XPS of Oxygen Atoms on Ag(111) and Ag(110) Surfaces: Accurate Study with SAC/SAC-CI Combined with Dipped Adcluster Model", Journal of Computational Chemistry, 34(21), 1828–1834 (2013) <a href="https://doi.org/10.1002/jcc.23324">10.1002/jcc.23324</a>
 
 2012
 
-Hiroyuki Nakashima, <u>Atsushi Ishikawa</u>, Yusaku I. Kurokawa & Hiroshi Nakatsuji, "Abstract: Solving the Schrödinger and Dirac Equations of Atoms and Molecules with Massively Parallel Computer", In 2012 SC Companion: High Performance Computing, Networking Storage and Analysis. IEEE 2012 (2012)
+Hiroyuki Nakashima, <u>Atsushi Ishikawa</u>, Yusaku I. Kurokawa & Hiroshi Nakatsuji, "Abstract: Solving the Schrödinger and Dirac Equations of Atoms and Molecules with Massively Parallel Computer", In 2012 SC Companion: High Performance Computing, Networking Storage and Analysis. IEEE 2012 (2012) <a href="https://doi.org/10.1109/sc.companion.2012.210">10.1109/sc.companion.2012.210</a>
 
-<u>Atsushi Ishikawa</u>, Yudai Tanimura, Yoshihide Nakao, Hirofumi Sato & Shigeyoshi Sakaki, "Complicated Electronic Process of C-C σ-Bond Activation of Cyclopropene by Ruthenium and Iridium Complexes: Theoretical Study", Organometallics, 31(23), 8189–8199 (2012)
+<u>Atsushi Ishikawa</u>, Yudai Tanimura, Yoshihide Nakao, Hirofumi Sato & Shigeyoshi Sakaki, "Complicated Electronic Process of C-C σ-Bond Activation of Cyclopropene by Ruthenium and Iridium Complexes: Theoretical Study", Organometallics, 31(23), 8189–8199 (2012) <a href="https://doi.org/10.1021/om300811g">10.1021/om300811g</a>
 
-<u>Atsushi Ishikawa</u>, Hiroyuki Nakashima & Hiroshi Nakatsuji, "Accurate Solutions of the Schrödinger and Dirac Equations of , HD+, and HT+: With and without Born-Oppenheimer Approximation and under Magnetic Field", Chemical Physics, 401, 62–72 (2012)
+<u>Atsushi Ishikawa</u>, Hiroyuki Nakashima & Hiroshi Nakatsuji, "Accurate Solutions of the Schrödinger and Dirac Equations of , HD+, and HT+: With and without Born-Oppenheimer Approximation and under Magnetic Field", Chemical Physics, 401, 62–72 (2012) <a href="https://doi.org/10.1016/j.chemphys.2011.09.013">10.1016/j.chemphys.2011.09.013</a>
 
 2011
 
-<u>Atsushi Ishikawa</u> & Shigeyoshi Sakaki, "Theoretical Study of Photoinduced Epoxidation of Olefins Catalyzed by Ruthenium Porphyrin", The Journal of Physical Chemistry A, 115(18), 4774–4785 (2011)
+<u>Atsushi Ishikawa</u> & Shigeyoshi Sakaki, "Theoretical Study of Photoinduced Epoxidation of Olefins Catalyzed by Ruthenium Porphyrin", The Journal of Physical Chemistry A, 115(18), 4774–4785 (2011) <a href="https://doi.org/10.1021/jp200650q">10.1021/jp200650q</a>
 
 2010
 
-<u>Atsushi Ishikawa</u>, Yoshihide Nakao, Hirofumi Sato & Shigeyoshi Sakaki, "Pd(ii)-Promoted Direct Cross-coupling Reaction of Arenes via Highly Regioselective Aromatic C-H Activation: A Theoretical Study", Dalton Transactions, 39(13), 3279 (2010)
+<u>Atsushi Ishikawa</u>, Yoshihide Nakao, Hirofumi Sato & Shigeyoshi Sakaki, "Pd(ii)-Promoted Direct Cross-coupling Reaction of Arenes via Highly Regioselective Aromatic C-H Activation: A Theoretical Study", Dalton Transactions, 39(13), 3279 (2010) <a href="https://doi.org/10.1039/b922312f">10.1039/b922312f</a>
 
 2009
 
-<u>Atsushi Ishikawa</u>, Yoshihide Nakao, Hirofumi Sato & Shigeyoshi Sakaki, "Oxygen Atom Transfer Reactions of Iridium and Osmium Complexes: Theoretical Study of Characteristic Features and Significantly Large Differences Between These Two Complexes", Inorganic Chemistry, 48(17), 8154–8163 (2009)
+<u>Atsushi Ishikawa</u>, Yoshihide Nakao, Hirofumi Sato & Shigeyoshi Sakaki, "Oxygen Atom Transfer Reactions of Iridium and Osmium Complexes: Theoretical Study of Characteristic Features and Significantly Large Differences Between These Two Complexes", Inorganic Chemistry, 48(17), 8154–8163 (2009) <a href="https://doi.org/10.1021/ic900285b">10.1021/ic900285b</a>
 
 2008
 
-<u>Atsushi Ishikawa</u>, Hiroyuki Nakashima & Hiroshi Nakatsuji, "Solving the Schrödinger and Dirac Equations of Hydrogen Molecular Ion Accurately by the Free Iterative Complement Interaction Method", The Journal of Chemical Physics, 128(12), 124103 (2008)
+<u>Atsushi Ishikawa</u>, Hiroyuki Nakashima & Hiroshi Nakatsuji, "Solving the Schrödinger and Dirac Equations of Hydrogen Molecular Ion Accurately by the Free Iterative Complement Interaction Method", The Journal of Chemical Physics, 128(12), 124103 (2008) <a href="https://doi.org/10.1063/1.2842068">10.1063/1.2842068</a>
 
 2007
 
-Lingyun Pan, <u>Atsushi Ishikawa</u> & Naoto Tamai, "Detection of Optical Trapping of CdTe Quantum Dots by Two-photon-induced Luminescence", Physical Review B, 75(16) (2007)
+Lingyun Pan, <u>Atsushi Ishikawa</u> & Naoto Tamai, "Detection of Optical Trapping of CdTe Quantum Dots by Two-photon-induced Luminescence", Physical Review B, 75(16) (2007) <a href="https://doi.org/10.1103/physrevb.75.161305">10.1103/physrevb.75.161305</a>
 
-Hiroshi Nakatsuji, Hiroyuki Nakashima, Yusaku Kurokawa & <u>Atsushi Ishikawa</u>, "Solving the Schrödinger Equation of Atoms and Molecules without Analytical Integration Based on the Free Iterative-Complement-Interaction Wave Function", Physical Review Letters, 99(24) (2007)
+Hiroshi Nakatsuji, Hiroyuki Nakashima, Yusaku Kurokawa & <u>Atsushi Ishikawa</u>, "Solving the Schrödinger Equation of Atoms and Molecules without Analytical Integration Based on the Free Iterative-Complement-Interaction Wave Function", Physical Review Letters, 99(24) (2007) <a href="https://doi.org/10.1103/physrevlett.99.240402">10.1103/physrevlett.99.240402</a>
